@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>myQuickFixIT — AI enablement for small business + non-profits</title>
+  <meta name="description" content="AI enablement for small business and non-profits. Practical guidance, guardrails, training, and rollout support. 30 years experience. Email: sales@myquickfixit.com" />
+
+  <meta property="og:title" content="myQuickFixIT — AI enablement for small business + non-profits" />
+  <meta property="og:description" content="Practical AI guidance, guardrails, training, and rollout support. 30 years experience." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#0b0f17;
+      --text:#e5e7eb;
+      --muted:#a3aab8;
+      --border:rgba(255,255,255,.10);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      --max: 1050px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background:
+        radial-gradient(900px 500px at 20% -10%, rgba(79,99,255,.25), transparent 60%),
+        radial-gradient(800px 450px at 90% 0%, rgba(124,58,237,.20), transparent 55%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 70px}
+    header{display:flex; align-items:center; justify-content:space-between; gap:14px; padding:8px 0 22px}
+    .brand img{height:38px; width:auto; display:block}
+    nav{display:flex; gap:14px; flex-wrap:wrap}
+    nav a{color:var(--muted); text-decoration:none; padding:8px 10px; border-radius:10px; border:1px solid transparent}
+    nav a:hover{color:var(--text); border-color:var(--border); background:rgba(255,255,255,.04)}
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:12px 14px; border-radius:12px;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.04);
+      text-decoration:none; color:var(--text);
+      transition: transform .12s ease, background .12s ease, border-color .12s ease;
+      white-space:nowrap;
+    }
+    .btn:hover{transform: translateY(-1px); background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.18)}
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(79,99,255,.95), rgba(124,58,237,.85));
+      border-color: rgba(255,255,255,.10);
+      box-shadow: var(--shadow);
+    }
+
+    .card{
+      background: rgba(15, 23, 42, .85);
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .hero{display:grid; grid-template-columns: 1.15fr .85fr; gap:14px; margin-top:6px}
+    .hero-left{padding:28px}
+    .hero-right{padding:20px; display:flex; flex-direction:column; gap:12px}
+
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:6px 10px; border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color:var(--muted); font-size:13px;
+      margin-right:8px; margin-bottom:8px;
+    }
+    h1{margin:14px 0 10px; font-size: clamp(30px, 4vw, 46px); letter-spacing:-0.02em; line-height:1.12}
+    .sub{margin:0 0 18px; color:var(--muted); font-size:16px; max-width: 60ch}
+    .cta{display:flex; gap:12px; flex-wrap:wrap; margin-top:18px}
+
+    .mini{
+      padding:16px; border-radius:14px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+    }
+    .mini h3{margin:0 0 6px; font-size:15px}
+    .mini p{margin:0; color:var(--muted); font-size:14px}
+
+    .section-head{display:flex; align-items:flex-end; justify-content:space-between; gap:12px; margin:24px 0 10px}
+    .section-head h2{margin:0; font-size:22px; letter-spacing:-0.01em}
+    .section-head .note{margin:0; color:var(--muted); font-size:13px}
+
+    .grid3{display:grid; grid-template-columns: repeat(3, 1fr); gap:12px}
+    .tile{
+      padding:18px;
+      border-radius: var(--radius);
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+    }
+    .tile h3{margin:0 0 8px; font-size:16px}
+    .tile p{margin:0; color:var(--muted); font-size:14px}
+
+    .contact{padding:24px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap}
+    footer{margin-top:20px; color:var(--muted); font-size:13px; display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; opacity:.9}
+
+    @media (max-width: 900px){
+      .hero{grid-template-columns: 1fr}
+      .grid3{grid-template-columns: 1fr}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="myquickfixit high quality transparent white lettering.png" alt="myQuickFixIT logo" />
+      </div>
+      <nav aria-label="Primary">
+        <a href="#ai-offers">What we do</a>
+        <a href="#how">How it works</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="mailto:sales@myquickfixit.com?subject=myQuickFixIT%20-%20AI%20Inquiry">Email</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="card hero-left">
+          <div>
+            <span class="pill">AI for small business + non-profits</span>
+            <span class="pill">Practical, safe, useful</span>
+            <span class="pill">30 years experience</span>
+          </div>
+
+          <h1>Make AI a real advantage — without the chaos.</h1>
+          <p class="sub">
+            myQuickFixIT helps small teams adopt AI in a way that’s useful, safe, and easy to maintain.
+            The focus is real-world improvements (less busywork, better consistency, faster output) with simple guardrails.
+          </p>
+
+          <div class="cta">
+            <a class="btn primary" href="mailto:sales@myquickfixit.com?subject=myQuickFixIT%20-%20AI%20Inquiry">Email sales@myquickfixit.com</a>
+            <a class="btn" href="#ai-offers">What we do</a>
+          </div>
+
+          <p class="sub" style="margin-top:14px; font-size:14px;">
+            Remote-first by default (most work can be done without disrupting your team).
+          </p>
+        </div>
+
+        <aside class="card hero-right">
+          <div class="mini">
+            <h3>Less busywork</h3>
+            <p>Turn repetitive tasks into faster, simpler workflows.</p>
+          </div>
+          <div class="mini">
+            <h3>More consistent output</h3>
+            <p>Standardize how your team writes, responds, and documents work.</p>
+          </div>
+          <div class="mini">
+            <h3>Guardrails + governance</h3>
+            <p>Clear rules so sensitive info doesn’t end up in the wrong place.</p>
+          </div>
+        </aside>
+      </div>
+
+      <section id="ai-offers">
+        <div class="section-head">
+          <h2>What we do</h2>
+          <p class="note">High-level support to help you adopt AI with confidence.</p>
+        </div>
+
+        <div class="grid3">
+          <div class="tile">
+            <h3>AI Guidance</h3>
+            <p>
+              We help you figure out where AI fits, what’s realistic for your team, and what to do first.
+            </p>
+          </div>
+
+          <div class="tile">
+            <h3>AI Setup</h3>
+            <p>
+              We help you implement simple, repeatable ways to use AI in day-to-day work.
+            </p>
+          </div>
+
+          <div class="tile">
+            <h3>AI Guardrails</h3>
+            <p>
+              We help you set rules and habits so AI is used safely and consistently.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="how">
+        <div class="section-head">
+          <h2>How it works</h2>
+          <p class="note">Simple, low-friction process.</p>
+        </div>
+
+        <div class="grid3">
+          <div class="tile">
+            <h3>1) Quick discovery</h3>
+            <p>We learn your workflows and where time gets wasted.</p>
+          </div>
+          <div class="tile">
+            <h3>2) Build the quick wins</h3>
+            <p>We implement improvements your team can use right away.</p>
+          </div>
+          <div class="tile">
+            <h3>3) Make it stick</h3>
+            <p>We add guardrails and simple training so it stays consistent.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="card contact">
+          <div>
+            <strong>Want to explore AI for your organization?</strong>
+            <div style="color:var(--muted); font-size:14px;">Email only: sales@myquickfixit.com</div>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a class="btn primary" href="mailto:sales@myquickfixit.com?subject=myQuickFixIT%20-%20AI%20Discovery%20Request&body=Hi%20myQuickFixIT%2C%0A%0AWe%E2%80%99re%20interested%20in%20using%20AI%20in%20our%20organization.%0A%0A-%20Org%20type%3A%0A-%20Team%20size%3A%0A-%20Current%20tools%20(M365%2FGoogle%2Fetc)%3A%0A-%20Top%203%20pain%20points%3A%0A%0AThanks%21">Email to get started</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© <span id="y"></span> myQuickFixIT</span>
+      <span>AI enablement for small business + non-profits</span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
